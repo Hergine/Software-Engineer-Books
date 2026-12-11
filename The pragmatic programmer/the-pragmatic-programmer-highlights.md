@@ -52,4 +52,47 @@ The scope and quality of the system you produce should be discussed as part of t
 
 ### Challenges
 <li>Look at the software tools and the operating systems that you use regularly. Can you find any evidence that these organizations and/or developpers are comfortable shipping software they know is not perfect? As a user, would you rather 1) Wait for them to get all the bugs out. 2) Have complex software and accept some bugs, or 3) Opt for simpler software with fewer defects.</li><br>
-<li>
+<i>Answer:</i> As part of the experience a windows user, I get something the pop up window of leaving a feedback any time things goes sideways.As a user, I'd opt for simpler softwre with fewer defects.<br></br>
+
+<li>Consider the effect of modularization on the delivery of software. Will it take more or less time to get a tightly coupled monolithic block of software to the required quality compared with a system designed as very loosely coupled modules or microservices? What are the advantages or disadvantages of each approach?</li><br>
+
+<i>Answer:</i> A system using loosely coupled modules makes updating easy and a better overall quality.
+A monolithic system is easier to get started with as there are not a lot of architetural overhead. Less complexity in the developement process. But as a result, it's difficult to test, maintain and update when the system grows as everything is tied together.
+
+The loosely coupled system is easy to update, maintain and test but more work is needed mostly on the architectural process before writing the first line of code.
+<br></br>
+
+<li> Can you think of popular software that suffers from feature bloat? That is software containing far more features than you would ever used, each feature introducing more opportunity for bugs and security vulnerabilities, and making the features you do use harder to find and manage. Are you in danger of falling into this trap yourself?</li></br>
+
+<i>One that comes to mind is facebook when speaking about feature bloat. Awareness is the key not to fall into this trap.</i>
+
+## Topic VI - Your knowledge portfolio
+
+> An investment in knowledge always pays the best interest.
+>
+> Benjamin Franklin
+
+Your ability to learn new things is your most important strategic asset.  But how do you learn how to learn, and how do you know what to learn?<br></br>
+
+<b>Guidelines for building a portfolio:</b>
+
+- Invest early: Invest regularly in your knowledge portfolio, away from interruptions.
+- Diversify: The more technologies you're comfortable with, the better you will be able to adjust to change. And don't forget all the other skills you need, including those non-technical areas.
+- Manage risk: Don't put all your technical eggs in one basket.
+- Buy low, sell high: Learn an emerging technology will pay off in the future just like JAVA paid off handsomely for the new addapters.
+- Rebalance: Change what's not working anymore. Try out new things.
+
+<b>A few suggestion about acquiring intelectual capital:</b>
+- Learn at least one new language every year.
+- Read a technical book each month.
+- Read non technical book too.
+- Take classes.
+- Participate in local users groups and meetups.
+- Experiment with differet environements.
+- Stay current
+
+Get familliar with object orientation, for instance, and you'll write procedural programs differently. Understand the functional programming paradigm and you'll write object-oriented code differently, and so on.
+
+
+
+
