@@ -91,8 +91,61 @@ Your ability to learn new things is your most important strategic asset.  But ho
 - Experiment with differet environements.
 - Stay current
 
-Get familliar with object orientation, for instance, and you'll write procedural programs differently. Understand the functional programming paradigm and you'll write object-oriented code differently, and so on.
+Get familliar with object orientation, for instance, and you'll write procedural programs differently. Understand the functional programming paradigm and you'll write object-oriented code differently, and so on.    
+
+Always think critically about what you read and hear. Ask yourself these questions: Who does this benefit? What's the context? When or where would this work? Why is this a problem?
+
+### Challenges
+- Start learning a new language this week. Always programmed in the same old language? Try Clojure, Elixir, Elm, F#, Go, Haskell, Python, R, Reason ML, Ruby, Rust, Scala, Swift, Typescript or anything else that appeals and/or looks as if you might like it.
+- Start reading a book. If you are doing very detailed implementation and coding, read a book on design and architecture. If you are doing high level design, read a book on coding techniques.
+- Go out and talk technology with people who aren't involved in your current project, or who don't work for the same company. Network in your company cafeteria, or maybe seek out fellow enthusiast at local meetup. 
+
+## Topic VII - Communicate!
+> I believe that it is better to be looked over than it is to be overlooked.
+>
+> Mae West, Belle of the Nineties, 1934
+> 
+Having the best ideas, the finest code, or the most pragmatic thinking is ultimately sterile unless you can communicate with other people.
+
+Developpers communicate on many levels. 
+<b>Here are some strategies for good communication.</b>
+
+- Know what you want to say
+- Know your audience
+- Adapt the message to the audience
+- Involve your audience
+- Choose your moment
+- Choose a style
+- Make it look good
+- Be a listener
+- Get back to people
+- Keep code and documentation together
+
+### Challenges
+- There are many good books that contain sections on communication within teams, including "The mythical Man Month: Essays on software engineering. And, Peopleware: Productive projects and teams. Make it a point to read these over the next 18 months. In addition, Dinausor Brains: Dealing with all these impossible people at work environements.
+- The next time you have to give a presentation or write a memo advocating some position, try working through the advice of this section before you start. Explicitly identify the audience and what you need to communicate. If appropriate, talk to your audience afterward and see how accurate your assessment of their needs was. 
+
+# A pragmatic approach
+Certain tips and tricks apply at all level of software developpement, processes that are virtually universal, and ideas that are almost axiomatic.
+
+## Topic VIII - The essence of good design
+Good design is better to change than bad design. ETC principle: Easier To Change. It's the principle that make:
+- Decoupling good because by isolating concern we make them easier to change.
+- Single responsability principle good, because a change in requirements is mirrored by a change in just one module.
+- Naming important because good make code easier to read, and you have to read it to change it.
+
+Try to make what you write replacable, so a chunck of code won't be a roadblock.
+
+### Chanllenges
+
+- Think about a design principle you use regularly. Is it intended to make things easy to change?
+
+<i>Answer</i>: I use the DRY principle(Don't Repeat Yourself) where one change only updates a single source of knowledge.
+
+- Also think about languages and programming paradigms(OO, FP, Reactive and so on). Do either have big positives or big negatives when it comes to help you write ETC code? Do any have both? When coding, what can you do to eliminate the negatives and accentuate the positives? 
+
+<i>Answer</i>: There are no languages or paradigms that have only positive or negative impact on ETC principle in code. Both, at some level allows ETC, at the same they present features that can have a negative impact to achieve it. To accentuate the positives over the negative is to code as consciously as possible so each line of code takes root from the ETC principle goal instead of just writing codes that works. 
 
 
-
-
+- Many editors have support (either build in or via extensions) to run commands when you save a file. Get your editor to pop up an ETC message every time you save and use it as a cue to think about the code you just wrote. Is it easy to change?
+                                                                                                                                                            <i>Answer</i>: I personally used Run On Save extension by Emaldwalk, and using a powershell script to write the ETC message then connected it to the extension to run whenever a I save a file in VSCode.     
